@@ -6,13 +6,13 @@ Offline, privacy-first AI voice agent that can listen, transcribe, think locally
 - Python 3.10+
 - Windows (tested), macOS/Linux should also work
 - Ollama installed and a model pulled (e.g., `llama3.1`)
-- Piper installed and a voice model (e.g., `en_US-amy-low.onnx`)
+- Piper installed and a voice model (e.g., `voice model/en_US-john-medium.onnx`)
 
 ## Setup
 ```bash
 python -m venv .venv
 .\.venv\Scripts\pip install -r requirements.txt
-```
+
 
 ## Run (Text Mode)
 ```bash
@@ -23,28 +23,30 @@ python -m venv .venv
 ```powershell
 .\.venv\Scripts\python ai_copilot\main.py --mode voice `
   --ollama-model llama3.1 `
-  --piper-model "S:\\Projects\\assistant\\voice model\\en_US-john-medium.onnx" `
-  --piper-config "S:\\Projects\\assistant\\voice model\\en_US-john-medium.onnx.json" `
-  --log-file S:\\Projects\\assistant\\logs\\session.jsonl
+  --piper-model "voice model/en_US-john-medium.onnx" `
+  --piper-config "voice model/en_US-john-medium.onnx.json" `
+  --log-file "logs/session.jsonl"
 ```
 - PowerShell uses backtick ` for line continuation. For CMD, replace backticks with carets ^.
 
 ### Quick launch scripts
 - PowerShell:
-```powershell
+```
 scripts\run_voice.ps1
 # options
 scripts\run_voice.ps1 -AutostartSeconds 10
 scripts\run_voice.ps1 -InputDevice 3
-scripts\run_voice.ps1 -ModelPath "S:\\Projects\\assistant\\voice model\\en_US-john-medium.onnx" -ConfigPath "S:\\Projects\\assistant\\voice model\\en_US-john-medium.onnx.json"
+scripts\run_voice.ps1 -ModelPath "voice model/en_US-john-medium.onnx" -ConfigPath "voice model/en_US-john-medium.onnx.json"
 # faster speech (lower length scale = faster)
 scripts\run_voice.ps1 -LengthScale 0.85
 ```
+
 - CMD:
-```cmd
+```
 scripts\run_voice.cmd
 scripts\run_voice.cmd --autostart-seconds 10
 ```
+
 > The CMD launcher defaults to `--tts-length-scale 0.9`. Adjust by appending, e.g. `--tts-length-scale 0.85`.
 - Press Enter to start/stop recording. The agent transcribes, generates, and speaks.
 - Piper requires the matching config JSON next to the model. If omitted, pass `--piper-config` explicitly.
@@ -53,8 +55,8 @@ Non-interactive (no keyboard, records N seconds immediately):
 ```powershell
 .\.venv\Scripts\python ai_copilot\main.py --mode voice `
   --ollama-model llama3.1 `
-  --piper-model "S:\\Projects\\assistant\\voice model\\en_US-john-medium.onnx" `
-  --piper-config "S:\\Projects\\assistant\\voice model\\en_US-john-medium.onnx.json" `
+  --piper-model "voice model/en_US-john-medium.onnx" `
+  --piper-config "voice model/en_US-john-medium.onnx.json" `
   --autostart-seconds 10
 ```
 
@@ -62,11 +64,11 @@ Non-interactive (no keyboard, records N seconds immediately):
 ```bash
 .\.venv\Scripts\python ai_copilot\main.py --mode continuous \
   --ollama-model llama3.1 \
-  --piper-model "C:\\path\\to\\en_US-amy-low.onnx" \
+  --piper-model "voice model/en_US-john-medium.onnx" \
   --wake-phrase "ai, take over" \
   --stop-phrase "stop" \
   --segment-seconds 3 \
-  --log-file S:\\Projects\\assistant\\logs\\session.jsonl
+  --log-file "logs/session.jsonl"
 ```
 
 ## Select Audio Device (for mic/Zoom/Discord/loopback)
