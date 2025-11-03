@@ -1,0 +1,42 @@
+{
+  "name": "",
+  "title": "",
+  "contact": {
+    "address": "",
+    "mobile": "",
+    "email": "",
+    "linkedin": "",
+    "github": ""
+  },
+  "summary": "",
+  "skills": [],
+  "tools": [],
+  "experience": [
+    {
+      "role": "",
+      "company": "",
+      "location": "",
+      "dates": "",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "school": "",
+      "location": "",
+      "degree": "",
+      "dates": "",
+      "focus": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "",
+      "stack": [],
+      "year": "",
+      "summary": ""
+    }
+  ],
+  "languages": {},
+  "style": ""
+}
