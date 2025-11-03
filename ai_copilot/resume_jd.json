@@ -1,0 +1,69 @@
+{
+  "personal_info": {
+    "name": "John Doe",
+    "title": "Full Stack Developer | AI Integration Specialist",
+    "phone": "(555) 123-4567",
+    "email": "john.doe@email.com",
+    "linkedin": "linkedin.com/in/johndoe-developer",
+    "github": "github.com/johndoe-dev",
+    "location": "San Francisco, CA"
+  },
+  "summary": "Highly motivated Full Stack Developer with 7+ years of experience in designing, developing, and deploying robust web applications. Expertise in Python (Django, Flask), React, and integrating modern AI/ML models (like LLMs via Ollama and local TTS/STT services) into production environments. Seeking to leverage technical skills in a challenging role focused on innovative personal assistant and copilot technologies.",
+  "experience": [
+    {
+      "company": "Tech Innovators Inc.",
+      "role": "Senior Full Stack Developer",
+      "duration": "Jan 2021 – Present",
+      "location": "San Francisco, CA",
+      "responsibilities": [
+        "Led a team of four developers in the design and deployment of a high-traffic SaaS platform using **Python/Django** and **React**.",
+        "Developed custom **API endpoints** for seamless integration with third-party services, improving data fetching efficiency by 30%.",
+        "Pioneered the integration of **Ollama-based LLMs** for real-time natural language processing (NLP) capabilities in internal tooling.",
+        "Implemented robust testing strategies using Pytest and Jest, achieving 95%+ code coverage across core application services."
+      ]
+    },
+    {
+      "company": "Creative Solutions Group",
+      "role": "Software Developer",
+      "duration": "Aug 2018 – Dec 2020",
+      "location": "Palo Alto, CA",
+      "responsibilities": [
+        "Contributed to the development of a customer relationship management (CRM) tool using **Flask** and **PostgreSQL**.",
+        "Managed front-end state using Redux, enhancing application responsiveness and user experience.",
+        "Wrote and maintained deployment scripts for **CI/CD pipelines** using Jenkins and Docker.",
+        "Optimized database queries, resulting in a 40% reduction in average page load time."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personal AI Assistant (as shown in project structure)",
+      "description": "A voice-activated copilot application utilizing local AI tools for privacy and speed.",
+      "details": [
+        "Engineered the core logic in `main.py` to manage the voice-based interaction loop (STT -> LLM -> TTS).",
+        "Integrated **Piper** for high-quality Text-to-Speech (`tts_utils.py`) and a custom **Speech-to-Text** utility (`stt_utils.py`).",
+        "Used **Ollama** as the local inference engine (`llm_utils.py`) for the core conversational AI model.",
+        "Developed cross-platform execution scripts (`run_voice.cmd`, `run_voice.ps1`) using relative paths for portability."
+      ]
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "JavaScript/TypeScript", "SQL", "Bash/PowerShell"],
+    "frameworks": ["Django", "Flask", "React", "Node.js"],
+    "databases": ["PostgreSQL", "MySQL", "SQLite"],
+    "tools_and_devops": ["Docker", "Git/GitHub", "AWS/Azure (Basic)", "VS Code", "CI/CD"],
+    "ai_ml": ["Ollama", "Large Language Models (LLMs)", "Piper TTS", "Speech Recognition", "OpenAI API"]
+  },
+  "education": [
+    {
+      "institution": "University of Technology, California",
+      "degree": "M.S. in Computer Science",
+      "duration": "2016 – 2018"
+    },
+    {
+      "institution": "State University of Innovation",
+      "degree": "B.S. in Software Engineering",
+      "duration": "2012 – 2016"
+    }
+  ]
+}
