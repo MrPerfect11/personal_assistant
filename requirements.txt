@@ -1,0 +1,14 @@
+# Core
+numpy==2.3.4
+sounddevice==0.5.3
+requests==2.32.5
+
+# STT (primary)
+faster-whisper==1.2.1
+
+# Optional: if you prefer the original Whisper + torch path
+# openai-whisper
+# torch
+
+# Note: faster-whisper pulls in onnxruntime/ctranslate2 and friends automatically
+
